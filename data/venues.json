@@ -1,0 +1,1721 @@
+{
+  "addresses": {
+    "akademia sztuk teatralnych im stanislawa wyspianskiego w krakowie filia we wroclawiu ul braniborska 59": {
+      "address": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu ul. Braniborska 59 53-680 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Szczepin",
+      "postcode": "53-680"
+    },
+    "al karkonoska 10": {
+      "address": "Al. Karkonoska 10, 53-015, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "53-015"
+    },
+    "al slaska 1": {
+      "address": "Al. Śląska 1, 54-118, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-118"
+    },
+    "aleja karkonoska 10": {
+      "address": "Aleja Karkonoska 10, 53-015, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "53-015"
+    },
+    "aleja slaska 1": {
+      "address": "Aleja Śląska 1, 54-118, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-118"
+    },
+    "bernardynska 5": {
+      "address": "Bernardyńska 5, 50-156, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-156"
+    },
+    "goralska 5": {
+      "address": "Góralska 5, 53-610, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-610"
+    },
+    "instytut im jerzego grotowskiego ul rynek ratusz 27": {
+      "address": "Instytut im. Jerzego Grotowskiego ul. Rynek-Ratusz 27 50-101 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-101"
+    },
+    "kazimierza wielkiego 50": {
+      "address": "Kazimierza Wielkiego 50, 50-078 Wroclaw, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-078"
+    },
+    "kolejowa 12": {
+      "address": "Kolejowa 12, 53-508, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Przedmieście Świdnickie",
+      "postcode": "53-508"
+    },
+    "krakowska 100": {
+      "address": "Krakowska 100, 50-427, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Przedmieście Oławskie",
+      "postcode": "50-427"
+    },
+    "opera wroclawska ul swidnicka 35": {
+      "address": "Opera Wrocławska ul. Świdnicka 35 50-066 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-066"
+    },
+    "pawla wlodkowica 7": {
+      "address": "Pawła Włodkowica 7, 50-072, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-072"
+    },
+    "pl powstancow warszawy 5": {
+      "address": "pl. Powstańców Warszawy 5, 50-153, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "50-153"
+    },
+    "pl strzegomski 2": {
+      "address": "pl. Strzegomski 2, 53-681, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-681"
+    },
+    "pl teatralny 4": {
+      "address": "pl. Teatralny 4, 50-051, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-051"
+    },
+    "pl uniwersytecki 1": {
+      "address": "Pl. Uniwersytecki 1, 50-137, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-137"
+    },
+    "pl wolnosci 1": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-071"
+    },
+    "pl wolnosci 7a": {
+      "address": "pl. Wolności 7a, 50-071, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-071"
+    },
+    "plac dominikanski 2 wejscie od ul k janickiego": {
+      "address": "Plac Dominikański 2 (wejście od ul. K. Janickiego), 50-159, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-159"
+    },
+    "plac nowy targ": {
+      "address": "plac Nowy Targ, 53-110, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-110"
+    },
+    "plac orlat lwowskich 20a": {
+      "address": "plac Orląt Lwowskich 20A, 53-605, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-605"
+    },
+    "plac swietego krzysztofa 1": {
+      "address": "plac Świętego Krzysztofa 1, 50-056 Wrocław, 50-056, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-056"
+    },
+    "plac uniwersytecki 1": {
+      "address": "Plac Uniwersytecki 1, 50-137, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-137"
+    },
+    "plac wolnosci 1": {
+      "address": "plac Wolności 1, 50-071, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-071"
+    },
+    "powstancow slaskich 95 i pietro": {
+      "address": "Powstańców Śląskich 95/I piętro, 53-332, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "53-332"
+    },
+    "przejscie garncarskie 2": {
+      "address": "przejście Garncarskie 2, 50-107, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-107"
+    },
+    "purkyniego 1": {
+      "address": "Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-155"
+    },
+    "rynek 6": {
+      "address": "Rynek 6, 50-106, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-106"
+    },
+    "sukiennice 14 15": {
+      "address": "Sukiennice 14/15, 50-107, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-107"
+    },
+    "teatr muzyczny capitol ul pilsudskiego 67": {
+      "address": "Teatr Muzyczny Capitol ul. Piłsudskiego 67 50-020 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-020"
+    },
+    "teatr polski gabrieli zapolskiej 3": {
+      "address": "Teatr Polski Gabrieli Zapolskiej 3 50-032 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-032"
+    },
+    "teatr polski w podziemiu piekarnia ul ksiecia witolda 62 67": {
+      "address": "Teatr Polski w Podziemiu Piekarnia ul. Księcia Witolda 62-67, 50-202 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-202"
+    },
+    "tramwajowa 1 3": {
+      "address": "Tramwajowa 1-3, 51-621, Wrocław",
+      "district": "fabryczna",
+      "postcode": "51-621"
+    },
+    "ul chociebuska 4 6": {
+      "address": "ul. Chociebuska 4-6, 54-433, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-433"
+    },
+    "ul cieszynskiego 9": {
+      "address": "ul. Cieszyńskiego 9, 50-136, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-136"
+    },
+    "ul generala wladyslawa sikorskiego 52": {
+      "address": "ul. Generała Władysława Sikorskiego 52, 63-500, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "63-500"
+    },
+    "ul goralska 5": {
+      "address": "ul. Góralska 5, 53-610, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-610"
+    },
+    "ul grabiszynska 184": {
+      "address": "ul. Grabiszyńska 184, 53-235, Wrocław",
+      "district": "fabryczna",
+      "postcode": "53-235"
+    },
+    "ul grabiszynska 241": {
+      "address": "ul. Grabiszyńska 241, 53-234, Wrocław",
+      "district": "fabryczna",
+      "postcode": "53-234"
+    },
+    "ul grabiszynska 56": {
+      "address": "ul. Grabiszyńska 56, 53-504, Wrocław",
+      "district": "fabryczna",
+      "postcode": "53-504"
+    },
+    "ul hubska 44 48": {
+      "address": "ul. Hubska 44-48, 50-502, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "50-502"
+    },
+    "ul jana ewangelisty purkyniego 1": {
+      "address": "ul. Jana Ewangelisty Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-155"
+    },
+    "ul joannitow 13": {
+      "address": "ul. Joannitów 13, 50-086, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "50-086"
+    },
+    "ul kaziemierza wielkiego 50": {
+      "address": "ul. Kaziemierza Wielkiego 50, 50-078, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-078"
+    },
+    "ul kazimierza wielkiego 29": {
+      "address": "Ul. Kazimierza Wielkiego 29, 50-077, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-077"
+    },
+    "ul kazimierza wielkiego 35": {
+      "address": "ul. Kazimierza Wielkiego 35, Wrocław, 50-077",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-077"
+    },
+    "ul kazimierza wielkiego 50": {
+      "address": "ul. Kazimierza Wielkiego 50, 52-231, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "52-231"
+    },
+    "ul kazimierza wlk 19a 21": {
+      "address": "ul. Kazimierza Wlk. 19a-21, 50-077, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-077"
+    },
+    "ul kolejowa 12": {
+      "address": "Ul. Kolejowa 12, 53-508, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-508"
+    },
+    "ul krakowska 100": {
+      "address": "ul. Krakowska 100, 50-427, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "50-427"
+    },
+    "ul krakowska 180": {
+      "address": "ul.Krakowska 180, 52-015, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Przedmieście Oławskie",
+      "postcode": "52-015"
+    },
+    "ul ksiecia witolda 60 3": {
+      "address": "ul. Księcia Witolda 60/3, 50-203, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "50-203"
+    },
+    "ul kuznicza 29a": {
+      "address": "Ul. Kuźnicza 29a, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "ul laciarska 4": {
+      "address": "ul. Łaciarska 4, 50-104, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-104"
+    },
+    "ul laciarska 61": {
+      "address": "ul. Łaciarska 61, 50-123, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-123"
+    },
+    "ul marszalka j pilsudskiego 67": {
+      "address": "ul. Marszałka J. Piłsudskiego 67, 50-019, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-019"
+    },
+    "ul mianowskiego 2b": {
+      "address": "ul. Mianowskiego 2b, 51-605, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "51-605"
+    },
+    "ul nowowiejska 38": {
+      "address": "ul. Nowowiejska 38, 50-315, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "50-315"
+    },
+    "ul ofiar oswiecimskich 36": {
+      "address": "ul. Ofiar Oświęcimskich 36, 50-069, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-069"
+    },
+    "ul olawska 13": {
+      "address": "ul. Oławska 13, 50-123, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-123"
+    },
+    "ul paczkowska 26": {
+      "address": "ul. Paczkowska 26, 50-502, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "50-502"
+    },
+    "ul pasterska 2b": {
+      "address": "ul. Pasterska 2B, 50-304, Wrocław",
+      "district": "psie-pole",
+      "osiedle": "Psie Pole-Zawidawie",
+      "postcode": "50-304"
+    },
+    "ul pilsudskiego 105": {
+      "address": "ul. Piłsudskiego 105, 50-085, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-085"
+    },
+    "ul pilsudskiego 19": {
+      "address": "ul. Piłsudskiego 19, 50-529, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-529"
+    },
+    "ul pilsudskiego 67": {
+      "address": "ul. Piłsudskiego 67, 50-019, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-019"
+    },
+    "ul pilsudskiego 74": {
+      "address": "ul. Piłsudskiego 74, 50-020, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-020"
+    },
+    "ul podwale 37 38": {
+      "address": "ul. Podwale 37/38, 50-040, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-040"
+    },
+    "ul purkyniego 1": {
+      "address": "ul. Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-155"
+    },
+    "ul purkyniego 11": {
+      "address": "ul. Purkyniego 11, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-155"
+    },
+    "ul rakietowa 33": {
+      "address": "ul. Rakietowa 33, 54-615, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-615"
+    },
+    "ul ruska 46a": {
+      "address": "ul. Ruska 46A, 50-079, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-079"
+    },
+    "ul rynek": {
+      "address": "ul. Rynek, 50-029, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-029"
+    },
+    "ul rzeznicza 32": {
+      "address": "ul. Rzeźnicza 32, 50-130, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-130"
+    },
+    "ul serbska 5a": {
+      "address": "ul. Serbska 5a, 51-111, Wrocław",
+      "district": "psie-pole",
+      "osiedle": "Psie Pole-Zawidawie",
+      "postcode": "51-111"
+    },
+    "ul slezna 37 39": {
+      "address": "ul. Ślężna 37/39, 53-110, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "53-110"
+    },
+    "ul soltysowicka 29h": {
+      "address": "ul. Sołtysowicka 29h, 51-168, Wrocław",
+      "district": "psie-pole",
+      "osiedle": "Psie Pole-Zawidawie",
+      "postcode": "51-168"
+    },
+    "ul spiska 1": {
+      "address": "ul. Spiska 1, 50-562, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "50-562"
+    },
+    "ul spizowa 16": {
+      "address": "ul. Spiżowa 16, 53-442, Wrocław",
+      "district": "fabryczna",
+      "postcode": "53-442"
+    },
+    "ul stefanii sempolowskiej 54a": {
+      "address": "ul. Stefanii Sempołowskiej 54a, 50-001, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "50-001"
+    },
+    "ul sukielicka  nowy dwor": {
+      "address": "ul. Sukielicka, 54-239, Wrocław - Nowy Dwór",
+      "district": "fabryczna",
+      "postcode": "54-239"
+    },
+    "ul sw marcina 12": {
+      "address": "ul. św. Marcina 12, 50-327, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-327"
+    },
+    "ul sw mikolaja 8 10": {
+      "address": "ul. Św. Mikołaja 8-10, 50-125, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-125"
+    },
+    "ul sw mikolaja 8 11": {
+      "address": "ul. Św. Mikołaja 8-11, 50-125, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-125"
+    },
+    "ul swidnicka 35": {
+      "address": "ul. Świdnicka 35, 50-066 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-066"
+    },
+    "ul swidnicka 37": {
+      "address": "ul. Świdnicka 37, 50-029, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-029"
+    },
+    "ul tramwajowa 1 3": {
+      "address": "ul. Tramwajowa 1-3, 51-621, Wrocław",
+      "district": "fabryczna",
+      "postcode": "51-621"
+    },
+    "ul wejherowska 34": {
+      "address": "ul. Wejherowska 34, 54-239, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-239"
+    },
+    "ul wielkopolska 72": {
+      "address": "ul. Wielkopolska 72, 54-027, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-027"
+    },
+    "ul wierzbowa 15": {
+      "address": "ul. Wierzbowa 15, 50-056, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-056"
+    },
+    "ul wita stwosza 12 2a": {
+      "address": "ul. Wita Stwosza 12/2a, 50-148, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-148"
+    },
+    "ul wittiga 10": {
+      "address": "ul. Wittiga 10, 51-628, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "51-628"
+    },
+    "ul wlodkowica 7": {
+      "address": "ul. Włodkowica 7, 50-072, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-072"
+    },
+    "ul wroblewskiego 1": {
+      "address": "ul. Wróblewskiego 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "51-618"
+    },
+    "ul wystawowa 1": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "postcode": "51-618"
+    },
+    "ul zwycieska 2": {
+      "address": "ul. Zwycięska 2, 53-033, Wrocław",
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice",
+      "postcode": "53-033"
+    },
+    "wroclawski teatr lalek pl teatralny 4": {
+      "address": "Wrocławski Teatr Lalek pl. Teatralny 4 50-051 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-051"
+    },
+    "wroclawski teatr pantomimy im henryka tomaszewskiego ul debowa 16": {
+      "address": "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego ul. Dębowa 16 53-121 Wrocław",
+      "district": "srodmiescie",
+      "postcode": "53-121"
+    },
+    "wroclawski teatr wspolczesny im marii i edmunda wiercinskich ul rzeznicza 12": {
+      "address": "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich ul. Rzeźnicza 12 50-132 Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-132"
+    }
+  },
+  "eteatr": {
+    "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu": {
+      "address": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu ul. Braniborska 59 53-680 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/czarownice-z-salem-s31756"
+    },
+    "Instytut im. Jerzego Grotowskiego": {
+      "address": "Instytut im. Jerzego Grotowskiego ul. Rynek-Ratusz 27 50-101 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/czarna-skrzynka-s31306"
+    },
+    "Opera Wrocławska": {
+      "address": "Opera Wrocławska ul. Świdnicka 35 50-066 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/rigoletto-s436"
+    },
+    "Teatr Avatar": {
+      "address": "Teatr Avatar ul. Św. Piotra 14; 59-220 Legnica",
+      "checked": "2026-12-01",
+      "city": "Legnica",
+      "sample": "https://e-teatr.pl/opowiesc-wigilijna-s31721"
+    },
+    "Teatr Dramatyczny im. Jerzego Szaniawskiego": {
+      "address": "Teatr Dramatyczny im. Jerzego Szaniawskiego pl. Teatralny 1 58-300 Wałbrzych",
+      "checked": "2026-12-01",
+      "city": "Wałbrzych",
+      "sample": "https://e-teatr.pl/klatwa-s29759"
+    },
+    "Teatr Lalki i Aktora w Wałbrzychu": {
+      "address": "Teatr Lalki i Aktora w Wałbrzychu ul. Jana Brzechwy 16 58-300 Wałbrzych",
+      "checked": "2026-12-01",
+      "city": "Wałbrzych",
+      "sample": "https://e-teatr.pl/akademia-pana-kleksa-s24770"
+    },
+    "Teatr Muzyczny Capitol": {
+      "address": "Teatr Muzyczny Capitol ul. Piłsudskiego 67 50-020 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/czarnoksieznik-z-krainy-oz-s10509"
+    },
+    "Teatr Polski": {
+      "address": "Teatr Polski Gabrieli Zapolskiej 3 50-032 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/gospodarstwo-zwierzat-opowiesc-s31281"
+    },
+    "Teatr Polski w Podziemiu": {
+      "address": "Teatr Polski w Podziemiu Piekarnia ul. Księcia Witolda 62-67, 50-202 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/wycinka-holzfaellen-s31617"
+    },
+    "Teatr im. Cypriana Kamila Norwida": {
+      "address": "Teatr im. Cypriana Kamila Norwida al. Wojska Polskiego 38 58-500 Jelenia Góra",
+      "checked": "2026-12-01",
+      "city": "Jelenia Góra",
+      "sample": "https://e-teatr.pl/przyjazne-dusze-s28398"
+    },
+    "Teatr im. Heleny Modrzejewskiej": {
+      "address": "Teatr im. Heleny Modrzejewskiej Rynek 39 59-220 Legnica",
+      "checked": "2026-12-01",
+      "city": "Legnica",
+      "sample": "https://e-teatr.pl/przegryw-s31755"
+    },
+    "Wrocławski Teatr Lalek": {
+      "address": "Wrocławski Teatr Lalek pl. Teatralny 4 50-051 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/slon-mi-na-ucho-nadepnal-s31759"
+    },
+    "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego": {
+      "address": "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego ul. Dębowa 16 53-121 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/krolowa-basn-podworkowa-s25465"
+    },
+    "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich": {
+      "address": "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich ul. Rzeźnicza 12 50-132 Wrocław",
+      "checked": "2026-12-01",
+      "city": "Wrocław",
+      "sample": "https://e-teatr.pl/syn-maluje-nasze-zycie-s31718"
+    },
+    "Zdrojowy Teatr Animacji": {
+      "address": "Zdrojowy Teatr Animacji Park Zdrojowy 1 58-560 Jelenia Góra",
+      "checked": "2026-12-01",
+      "city": "Jelenia Góra",
+      "sample": "https://e-teatr.pl/betlejem-s31774"
+    }
+  },
+  "postcodes": {
+    "50-001": {
+      "district": "srodmiescie"
+    },
+    "50-019": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-020": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-029": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-032": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-040": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-051": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-056": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-066": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-069": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-071": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-072": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-077": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-078": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-079": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-085": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-086": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "50-101": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-104": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-106": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-107": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-123": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-125": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-130": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-132": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-136": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-137": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-148": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-153": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "50-155": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-156": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-159": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-202": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-203": {
+      "district": "srodmiescie"
+    },
+    "50-304": {
+      "district": "psie-pole",
+      "osiedle": "Psie Pole-Zawidawie"
+    },
+    "50-315": {
+      "district": "srodmiescie"
+    },
+    "50-327": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-427": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "50-502": {
+      "district": "srodmiescie"
+    },
+    "50-529": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "50-562": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "51-111": {
+      "district": "psie-pole",
+      "osiedle": "Psie Pole-Zawidawie"
+    },
+    "51-168": {
+      "district": "psie-pole",
+      "osiedle": "Psie Pole-Zawidawie"
+    },
+    "51-605": {
+      "district": "srodmiescie"
+    },
+    "51-618": {
+      "district": "srodmiescie"
+    },
+    "51-621": {
+      "district": "fabryczna"
+    },
+    "51-628": {
+      "district": "srodmiescie"
+    },
+    "52-015": {
+      "district": "krzyki",
+      "osiedle": "Przedmieście Oławskie"
+    },
+    "52-231": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "53-015": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "53-033": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "53-110": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "53-121": {
+      "district": "srodmiescie"
+    },
+    "53-234": {
+      "district": "fabryczna"
+    },
+    "53-235": {
+      "district": "fabryczna"
+    },
+    "53-332": {
+      "district": "krzyki",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "53-442": {
+      "district": "fabryczna"
+    },
+    "53-504": {
+      "district": "fabryczna"
+    },
+    "53-508": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "53-605": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "53-610": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "53-680": {
+      "district": "stare-miasto",
+      "osiedle": "Szczepin"
+    },
+    "53-681": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
+    "54-027": {
+      "district": "fabryczna"
+    },
+    "54-118": {
+      "district": "fabryczna"
+    },
+    "54-239": {
+      "district": "fabryczna"
+    },
+    "54-433": {
+      "district": "fabryczna"
+    },
+    "54-615": {
+      "district": "fabryczna"
+    },
+    "63-500": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    }
+  },
+  "venues": {
+    "a2 centrum koncertowe": {
+      "address": "ul. Góralska 5, 53-610, Wrocław",
+      "district": "stare-miasto",
+      "name": "A2 Centrum Koncertowe",
+      "osiedle": "Stare Miasto"
+    },
+    "akademia sztuk teatralnych im stanislawa wyspianskiego w krakowie filia we wroclawiu": {
+      "address": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu ul. Braniborska 59 53-680 Wrocław",
+      "district": "stare-miasto",
+      "name": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu",
+      "osiedle": "Szczepin"
+    },
+    "alive": {
+      "district": "stare-miasto",
+      "name": "Klub Alive",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "alive wroclaw": {
+      "address": "Kolejowa 12, 53-508, Wrocław",
+      "district": "stare-miasto",
+      "name": "Alive Wrocław",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "arsenal muzeum miejskie wroclawia": {
+      "address": "ul. Cieszyńskiego 9, 50-136, Wrocław",
+      "district": "stare-miasto",
+      "name": "Arsenał – Muzeum Miejskie Wrocławia",
+      "osiedle": "Stare Miasto"
+    },
+    "art cafe kalambur": {
+      "address": "Ul. Kuźnicza 29a, Wrocław",
+      "district": "stare-miasto",
+      "name": "Art Cafe Kalambur",
+      "osiedle": "Stare Miasto"
+    },
+    "aula leopoldina": {
+      "address": "Pl. Uniwersytecki 1, 50-137, Wrocław",
+      "district": "stare-miasto",
+      "name": "Aula Leopoldina",
+      "osiedle": "Stare Miasto"
+    },
+    "beyond music club": {
+      "address": "ul. Łaciarska 61, 50-123, Wrocław",
+      "district": "stare-miasto",
+      "name": "Beyond Music Club",
+      "osiedle": "Stare Miasto"
+    },
+    "browar mieszczanski wroclaw": {
+      "address": "ul. Hubska 44-48, 50-502, Wrocław",
+      "district": "srodmiescie",
+      "name": "Browar Mieszczański Wrocław"
+    },
+    "cafe mili": {
+      "address": "ul. Spiżowa 16, 53-442, Wrocław",
+      "district": "fabryczna",
+      "name": "Cafe Mili"
+    },
+    "centrum historii zajezdnia": {
+      "address": "ul. Grabiszyńska 184, 53-235, Wrocław",
+      "district": "fabryczna",
+      "name": "Centrum Historii Zajezdnia"
+    },
+    "centrum koncertowe a2": {
+      "address": "ul. Góralska 5, 53-610, Wrocław",
+      "district": "stare-miasto",
+      "name": "Centrum Koncertowe A2",
+      "osiedle": "Stare Miasto"
+    },
+    "centrum kultury agora": {
+      "address": "ul. Serbska 5a, 51-111, Wrocław",
+      "district": "psie-pole",
+      "name": "Centrum Kultury Agora",
+      "osiedle": "Psie Pole-Zawidawie"
+    },
+    "centrum kultury nowy pafawag": {
+      "address": "ul. Chociebuska 4-6, 54-433, Wrocław",
+      "district": "fabryczna",
+      "name": "Centrum Kultury Nowy Pafawag"
+    },
+    "centrum kultury nowy pafawag wczesniej ck wroclaw zachod": {
+      "address": "ul. Chociebuska 4-6, 54-433, Wrocław",
+      "district": "fabryczna",
+      "name": "Centrum Kultury Nowy Pafawag (wcześniej CK Wrocław-Zachód)"
+    },
+    "cialo": {
+      "address": "ul. Joannitów 13, 50-086, Wrocław",
+      "district": "krzyki",
+      "name": "Ciało",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "coffee planet wroclaw": {
+      "address": "ul. Księcia Witolda 60/3, 50-203, Wrocław",
+      "district": "srodmiescie",
+      "name": "Coffee Planet Wrocław"
+    },
+    "czasoprzestrzen zajezdnia dabie klub lacznik": {
+      "address": "ul. Tramwajowa 1-3, 51-621, Wrocław",
+      "district": "fabryczna",
+      "name": "Czasoprzestrzeń (Zajezdnia Dąbie) / Klub Łącznik"
+    },
+    "dawna pralnia krakowska 180 teatr dialogu": {
+      "address": "ul.Krakowska 180, 52-015, Wrocław",
+      "district": "krzyki",
+      "name": "Dawna Pralnia – Krakowska 180 – Teatr Dialogu",
+      "osiedle": "Przedmieście Oławskie"
+    },
+    "dom edyty stein": {
+      "address": "ul. Nowowiejska 38, 50-315, Wrocław",
+      "district": "srodmiescie",
+      "name": "Dom Edyty Stein"
+    },
+    "dom zakonny zgromadzenie siostr szkolnych de notre dame": {
+      "address": "ul. św. Marcina 12, 50-327, Wrocław",
+      "district": "stare-miasto",
+      "name": "Dom Zakonny – Zgromadzenie Sióstr Szkolnych de Notre Dame",
+      "osiedle": "Stare Miasto"
+    },
+    "dworzec glowny we wroclawiu": {
+      "address": "ul. Piłsudskiego 105, 50-085, Wrocław",
+      "district": "stare-miasto",
+      "name": "Dworzec Główny we Wrocławiu",
+      "osiedle": "Stare Miasto"
+    },
+    "dzialan tworczych swiatowid": {
+      "district": "srodmiescie",
+      "name": "Ośrodek Działań Twórczych Światowid",
+      "osiedle": "Biskupin-Sępolno-Dąbie-Bartoszowice"
+    },
+    "ewangelicki kosciol opatrznosci bozej": {
+      "address": "Ul. Kazimierza Wielkiego 29, 50-077, Wrocław",
+      "district": "stare-miasto",
+      "name": "Ewangelicki Kościół Opatrzności Bożej",
+      "osiedle": "Stare Miasto"
+    },
+    "firlej": {
+      "district": "fabryczna",
+      "name": "Klub Firlej",
+      "osiedle": "Grabiszyn-Grabiszynek"
+    },
+    "firlej osrodek dzialan artystycznych": {
+      "address": "ul. Grabiszyńska 56, 53-504, Wrocław",
+      "district": "fabryczna",
+      "name": "Firlej – Ośrodek Działań Artystycznych"
+    },
+    "galeria sztuka na miejscu": {
+      "address": "ul. Łaciarska 4, 50-104, Wrocław",
+      "district": "stare-miasto",
+      "name": "Galeria Sztuka na miejscu",
+      "osiedle": "Stare Miasto"
+    },
+    "gem kompleks hotelowo rekreacyjny": {
+      "address": "ul. Mianowskiego 2b, 51-605, Wrocław",
+      "district": "srodmiescie",
+      "name": "Gem – Kompleks Hotelowo-Rekreacyjny"
+    },
+    "hala orbita": {
+      "address": "ul. Wejherowska 34, 54-239, Wrocław",
+      "district": "fabryczna",
+      "name": "Hala Orbita"
+    },
+    "hala orion": {
+      "address": "ul. Rakietowa 33, 54-615, Wrocław",
+      "district": "fabryczna",
+      "name": "Hala Orion"
+    },
+    "hala orion terminal event center hotel": {
+      "address": "ul. Rakietowa 33, 54-615, Wrocław",
+      "district": "fabryczna",
+      "name": "Hala Orion / Terminal Event Center / Hotel"
+    },
+    "hala stulecia": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Hala Stulecia",
+      "osiedle": "Zacisze-Zalesie-Szczytniki"
+    },
+    "hala stulecia sala audytoryjna": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Hala Stulecia - Sala Audytoryjna"
+    },
+    "hala stulecia wroclaw": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Hala Stulecia Wrocław"
+    },
+    "historii zajezdnia": {
+      "district": "fabryczna",
+      "name": "Centrum Historii Zajezdnia",
+      "osiedle": "Grabiszyn-Grabiszynek"
+    },
+    "hotel altus palace destigo hotels": {
+      "address": "ul. Wierzbowa 15, 50-056, Wrocław",
+      "district": "stare-miasto",
+      "name": "Hotel Altus Palace - Destigo Hotels",
+      "osiedle": "Stare Miasto"
+    },
+    "huta": {
+      "address": "ul. Grabiszyńska 241, 53-234, Wrocław",
+      "district": "fabryczna",
+      "name": "Huta"
+    },
+    "iase instytut automatyki systemow energetycznych we wroclawiu": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "IASE – Instytut Automatyki Systemów Energetycznych we Wrocławiu"
+    },
+    "impart centrum": {
+      "address": "ul. Piłsudskiego 19, 50-529, Wrocław",
+      "district": "stare-miasto",
+      "name": "Impart Centrum",
+      "osiedle": "Stare Miasto"
+    },
+    "impart centrum wroclaw": {
+      "address": "ul. Piłsudskiego 19, 50-529, Wrocław",
+      "district": "stare-miasto",
+      "name": "Impart Centrum Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "instytut im jerzego grotowskiego": {
+      "address": "Instytut im. Jerzego Grotowskiego ul. Rynek-Ratusz 27 50-101 Wrocław",
+      "district": "stare-miasto",
+      "name": "Instytut im. Jerzego Grotowskiego",
+      "osiedle": "Stare Miasto"
+    },
+    "kino nowe horyzonty": {
+      "address": "ul. Kazimierza Wlk. 19a-21, 50-077, Wrocław",
+      "district": "stare-miasto",
+      "name": "Kino Nowe Horyzonty",
+      "osiedle": "Stare Miasto"
+    },
+    "klub alive": {
+      "address": "Ul. Kolejowa 12, 53-508, Wrocław",
+      "district": "stare-miasto",
+      "name": "Klub Alive",
+      "osiedle": "Stare Miasto"
+    },
+    "klub firlej": {
+      "address": "ul. Grabiszyńska 56, 53-504, Wrocław",
+      "district": "fabryczna",
+      "name": "Klub Firlej",
+      "osiedle": "Grabiszyn-Grabiszynek"
+    },
+    "klub lacznik": {
+      "address": "Tramwajowa 1-3, 51-621, Wrocław",
+      "district": "fabryczna",
+      "name": "Klub Łącznik"
+    },
+    "klub momenty": {
+      "address": "50-069, Wrocław",
+      "district": "stare-miasto",
+      "name": "Klub Momenty",
+      "osiedle": "Stare Miasto"
+    },
+    "klub muzyczny liverpool": {
+      "address": "ul. Świdnicka 37, 50-029, Wrocław",
+      "district": "stare-miasto",
+      "name": "Klub Muzyczny LIVERPOOL",
+      "osiedle": "Stare Miasto"
+    },
+    "klub nietota": {
+      "address": "ul. Kazimierza Wielkiego 50, 52-231, Wrocław",
+      "district": "stare-miasto",
+      "name": "Klub Nietota",
+      "osiedle": "Stare Miasto"
+    },
+    "klub wedrowki": {
+      "address": "ul. Podwale 37/38, 50-040, Wrocław",
+      "district": "stare-miasto",
+      "name": "Klub Wędrówki",
+      "osiedle": "Stare Miasto"
+    },
+    "kolejkowo": {
+      "address": "Powstańców Śląskich 95/I piętro, 53-332, Wrocław",
+      "district": "krzyki",
+      "name": "Kolejkowo",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "koncertowe a2": {
+      "district": "stare-miasto",
+      "name": "Centrum Koncertowe A2",
+      "osiedle": "Szczepin"
+    },
+    "kosciol ewangelicko augsburski sw krzysztofa": {
+      "address": "plac Świętego Krzysztofa 1, 50-056 Wrocław, 50-056, Wrocław",
+      "district": "stare-miasto",
+      "name": "Kościół Ewangelicko-Augsburski św. Krzysztofa",
+      "osiedle": "Stare Miasto"
+    },
+    "kultury agora": {
+      "district": "psie-pole",
+      "name": "Centrum Kultury Agora",
+      "osiedle": "Karłowice-Różanka"
+    },
+    "kultury nowy pafawag": {
+      "district": "fabryczna",
+      "name": "Centrum Kultury Nowy Pafawag",
+      "osiedle": "Nowy Dwór"
+    },
+    "kultury nowy pafawag wczesniej ck wroclaw zachod": {
+      "district": "fabryczna",
+      "name": "Centrum Kultury Nowy Pafawag (wcześniej CK Wrocław-Zachód)",
+      "osiedle": "Nowy Dwór"
+    },
+    "lacznik": {
+      "district": "fabryczna",
+      "name": "Klub Łącznik",
+      "osiedle": "Grabiszyn-Grabiszynek"
+    },
+    "lewitacja": {
+      "address": "ul. Św. Mikołaja 8-11, 50-125, Wrocław",
+      "district": "stare-miasto",
+      "name": "Lewitacja",
+      "osiedle": "Stare Miasto"
+    },
+    "lodowisko i tor wrotkarski sukielicka": {
+      "address": "ul. Sukielicka, 54-239, Wrocław - Nowy Dwór",
+      "district": "fabryczna",
+      "name": "Lodowisko i Tor Wrotkarski Sukielicka"
+    },
+    "manana cafe wroclaw": {
+      "address": "ul. Św. Mikołaja 8-10, 50-125, Wrocław",
+      "district": "stare-miasto",
+      "name": "Manana Cafe Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "marina kleczkow": {
+      "address": "ul. Pasterska 2B, 50-304, Wrocław",
+      "district": "psie-pole",
+      "name": "Marina Kleczków",
+      "osiedle": "Psie Pole-Zawidawie"
+    },
+    "miejska biblioteka publiczna im t rozewicza we wroclawiu cal soltysowice": {
+      "address": "ul. Sołtysowicka 29h, 51-168, Wrocław",
+      "district": "psie-pole",
+      "name": "Miejska Biblioteka Publiczna im. T. Różewicza we Wrocławiu, CAL Sołtysowice",
+      "osiedle": "Psie Pole-Zawidawie"
+    },
+    "momenty": {
+      "district": "stare-miasto",
+      "name": "Klub Momenty",
+      "osiedle": "Stare Miasto"
+    },
+    "momenty klub muzyczny": {
+      "address": "ul. Ofiar Oświęcimskich 36, 50-069, Wrocław",
+      "district": "stare-miasto",
+      "name": "Momenty Klub Muzyczny",
+      "osiedle": "Stare Miasto"
+    },
+    "muzeum architektury we wroclawiu": {
+      "address": "Bernardyńska 5, 50-156, Wrocław",
+      "district": "stare-miasto",
+      "name": "Muzeum Architektury we Wrocławiu",
+      "osiedle": "Stare Miasto"
+    },
+    "muzeum gry i komputery minionej ery": {
+      "address": "plac Orląt Lwowskich 20A, 53-605, Wrocław",
+      "district": "stare-miasto",
+      "name": "Muzeum Gry i Komputery Minionej Ery",
+      "osiedle": "Stare Miasto"
+    },
+    "muzeum narodowe we wroclawiu": {
+      "address": "pl. Powstańców Warszawy 5, 50-153, Wrocław",
+      "district": "krzyki",
+      "name": "Muzeum Narodowe we Wrocławiu",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "muzeum pana tadeusza wroclaw": {
+      "address": "Rynek 6, 50-106, Wrocław",
+      "district": "stare-miasto",
+      "name": "Muzeum Pana Tadeusza Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "muzeum teatru im henryka tomaszewskiego": {
+      "address": "pl. Wolności 7a, 50-071, Wrocław",
+      "district": "stare-miasto",
+      "name": "Muzeum Teatru im. Henryka Tomaszewskiego",
+      "osiedle": "Stare Miasto"
+    },
+    "muzyczny capitol": {
+      "district": "stare-miasto",
+      "name": "Teatr Muzyczny Capitol",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "muzyczny liverpool": {
+      "district": "stare-miasto",
+      "name": "Klub Muzyczny Liverpool",
+      "osiedle": "Stare Miasto"
+    },
+    "mww muzeum wspolczesne wroclaw": {
+      "address": "pl. Strzegomski 2, 53-681, Wrocław",
+      "district": "stare-miasto",
+      "name": "MWW Muzeum Współczesne Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "narodowe forum muzyki": {
+      "address": "plac Wolności 1, 50-071, Wrocław",
+      "district": "stare-miasto",
+      "name": "Narodowe Forum Muzyki",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm foyer 3": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, foyer -3",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm sala czarna": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, Sala Czarna",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm sala czerwona": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, Sala Czerwona",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm sala glowna orlen": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, Sala Główna ORLEN",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm sala kameralna": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, Sala Kameralna",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm sale koncertowe": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, sale koncertowe",
+      "osiedle": "Stare Miasto"
+    },
+    "nfm vip room 1": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, VIP Room (+1)",
+      "osiedle": "Stare Miasto"
+    },
+    "nietota": {
+      "address": "Kazimierza Wielkiego 50, 50-078 Wroclaw, Wrocław",
+      "district": "stare-miasto",
+      "name": "Nietota",
+      "osiedle": "Stare Miasto"
+    },
+    "nietota wroclaw": {
+      "address": "ul. Kaziemierza Wielkiego 50, 50-078, Wrocław",
+      "district": "stare-miasto",
+      "name": "Nietota Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "niewdzialny dom wroclaw": {
+      "address": "ul. Wita Stwosza 12/2a, 50-148, Wrocław",
+      "district": "stare-miasto",
+      "name": "Niewdzialny Dom Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "not dom krajowy prowincji slaskiej we wroclawiu": {
+      "address": "ul. Piłsudskiego 74, 50-020, Wrocław",
+      "district": "stare-miasto",
+      "name": "NOT – Dom Krajowy Prowincji Śląskiej we Wrocławiu",
+      "osiedle": "Stare Miasto"
+    },
+    "opera wroclawska": {
+      "address": "ul. Świdnicka 35, 50-066 Wrocław",
+      "district": "stare-miasto",
+      "name": "Opera Wrocławska",
+      "osiedle": "Stare Miasto"
+    },
+    "oratorium marianum": {
+      "address": "pl. Uniwersytecki 1, 50-137, Wrocław",
+      "district": "stare-miasto",
+      "name": "Oratorium Marianum",
+      "osiedle": "Stare Miasto"
+    },
+    "oratorium marianum aula leopoldynska muzeum uniwersytetu wroclawskiego": {
+      "address": "Plac Uniwersytecki 1, 50-137, Wrocław",
+      "district": "stare-miasto",
+      "name": "Oratorium Marianum / Aula Leopoldyńska  / Muzeum Uniwersytetu Wrocławskiego",
+      "osiedle": "Stare Miasto"
+    },
+    "orbita": {
+      "district": "fabryczna",
+      "name": "Hala Orbita",
+      "osiedle": "Pilczyce-Kozanów-Popowice Północne"
+    },
+    "orion": {
+      "district": "fabryczna",
+      "name": "Hala Orion",
+      "osiedle": "Muchobór Wielki"
+    },
+    "orion terminal event center hotel": {
+      "district": "fabryczna",
+      "name": "Hala Orion / Terminal Event Center / Hotel",
+      "osiedle": "Muchobór Wielki"
+    },
+    "orlen main hall": {
+      "address": "Plac Wolności 1, 50-071, Wrocław",
+      "district": "stare-miasto",
+      "name": "ORLEN Main Hall",
+      "osiedle": "Stare Miasto"
+    },
+    "osrodek dzialan tworczych swiatowid": {
+      "address": "ul. Stefanii Sempołowskiej 54a, 50-001, Wrocław",
+      "district": "srodmiescie",
+      "name": "Ośrodek Działań Twórczych Światowid"
+    },
+    "palac krolewski muzeum historyczne i sztuki medalierskiej": {
+      "address": "ul. Kazimierza Wielkiego 35, Wrocław, 50-077",
+      "district": "stare-miasto",
+      "name": "Pałac Królewski | Muzeum Historyczne i Sztuki Medalierskiej",
+      "osiedle": "Stare Miasto"
+    },
+    "panorama raclawicka we wroclawiu": {
+      "address": "ul. Purkyniego 11, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "name": "Panorama Racławicka we Wrocławiu",
+      "osiedle": "Stare Miasto"
+    },
+    "papa bar": {
+      "address": "ul. Rzeźnicza 32, 50-130, Wrocław",
+      "district": "stare-miasto",
+      "name": "Papa Bar",
+      "osiedle": "Stare Miasto"
+    },
+    "pawilon czterech kopul muzeum sztuki wspolczesnej": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Pawilon Czterech Kopuł Muzeum Sztuki Współczesnej"
+    },
+    "piekarnia centrum sztuk performatywnych instytutu grotowskiego": {
+      "district": "stare-miasto",
+      "name": "Piekarnia – Centrum Sztuk Performatywnych Instytutu Grotowskiego",
+      "osiedle": "Stare Miasto"
+    },
+    "plac nowy targ wroclaw": {
+      "address": "plac Nowy Targ, 53-110, Wrocław",
+      "district": "stare-miasto",
+      "name": "Plac Nowy Targ Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "polski": {
+      "district": "stare-miasto",
+      "name": "Teatr Polski",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "polski w podziemiu": {
+      "district": "stare-miasto",
+      "name": "Teatr Polski w Podziemiu",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "prl klub": {
+      "address": "ul. Generała Władysława Sikorskiego 52, 63-500, Wrocław",
+      "district": "stare-miasto",
+      "name": "PRL Klub",
+      "osiedle": "Stare Miasto"
+    },
+    "protokultura": {
+      "address": "53-607, Wrocław",
+      "district": "stare-miasto",
+      "name": "Protokultura",
+      "osiedle": "Stare Miasto"
+    },
+    "proza": {
+      "address": "przejście Garncarskie 2, 50-107, Wrocław",
+      "district": "stare-miasto",
+      "name": "Proza",
+      "osiedle": "Stare Miasto"
+    },
+    "przestrzenie nfm": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "Przestrzenie NFM",
+      "osiedle": "Stare Miasto"
+    },
+    "rynek we wroclawiu": {
+      "address": "ul. Rynek, 50-029, Wrocław",
+      "district": "stare-miasto",
+      "name": "Rynek we Wrocławiu",
+      "osiedle": "Stare Miasto"
+    },
+    "sala koncertowa radia wroclaw": {
+      "address": "Al. Karkonoska 10, 53-015, Wrocław",
+      "district": "krzyki",
+      "name": "Sala Koncertowa Radia Wrocław",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "sala koncertowa radia wroclaw im jana kaczmarka": {
+      "address": "Aleja Karkonoska 10, 53-015, Wrocław",
+      "district": "krzyki",
+      "name": "Sala Koncertowa Radia Wrocław im. Jana Kaczmarka",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "sala sesyjna dworca wroclaw glowny": {
+      "address": "ul. Piłsudskiego 105, 50-085, Wrocław",
+      "district": "stare-miasto",
+      "name": "Sala Sesyjna Dworca Wrocław Główny",
+      "osiedle": "Stare Miasto"
+    },
+    "sala witrazowa stary klasztor": {
+      "address": "ul. Jana Ewangelisty Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "name": "Sala Witrażowa - Stary Klasztor",
+      "osiedle": "Stare Miasto"
+    },
+    "sanktuarium golgoty wschodu": {
+      "address": "ul. Wittiga 10, 51-628, Wrocław",
+      "district": "srodmiescie",
+      "name": "Sanktuarium Golgoty Wschodu"
+    },
+    "spiska centrum treningowe spartan": {
+      "address": "ul. Spiska 1, 50-562, Wrocław",
+      "district": "krzyki",
+      "name": "Spiska – Centrum Treningowe Spartan",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "stadion wroclaw tarczynski arena": {
+      "address": "Al. Śląska 1, 54-118, Wrocław",
+      "district": "fabryczna",
+      "name": "Stadion Wrocław (Tarczyński Arena)"
+    },
+    "stara garbarnia": {
+      "address": "ul. Wielkopolska 72, 54-027, Wrocław",
+      "district": "fabryczna",
+      "name": "Stara Garbarnia"
+    },
+    "stary cmentarz zydowski muzeum sztuki cmentarnej": {
+      "address": "ul. Ślężna 37/39, 53-110, Wrocław",
+      "district": "stare-miasto",
+      "name": "Stary Cmentarz Żydowski | Muzeum Sztuki Cmentarnej",
+      "osiedle": "Stare Miasto"
+    },
+    "stary klasztor": {
+      "address": "Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "name": "Stary Klasztor",
+      "osiedle": "Stare Miasto"
+    },
+    "stary klasztor piwnica": {
+      "address": "ul. Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "name": "Stary Klasztor - Piwnica",
+      "osiedle": "Stare Miasto"
+    },
+    "stary klasztor wroclaw": {
+      "address": "ul. Purkyniego 1, 50-155, Wrocław",
+      "district": "stare-miasto",
+      "name": "Stary Klasztor Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "stary ratusz muzeum sztuki mieszczanskiej": {
+      "address": "Sukiennice 14/15, 50-107, Wrocław",
+      "district": "stare-miasto",
+      "name": "Stary Ratusz – Muzeum Sztuki Mieszczańskiej",
+      "osiedle": "Stare Miasto"
+    },
+    "stary refektarz przy klasztorze o dominikanow": {
+      "address": "Plac Dominikański 2 (wejście od ul. K. Janickiego), 50-159, Wrocław",
+      "district": "stare-miasto",
+      "name": "Stary Refektarz przy Klasztorze o. Dominikanów",
+      "osiedle": "Stare Miasto"
+    },
+    "stulecia": {
+      "district": "srodmiescie",
+      "name": "Hala Stulecia",
+      "osiedle": "Zacisze-Zalesie-Szczytniki"
+    },
+    "stulecia sala audytoryjna": {
+      "district": "srodmiescie",
+      "name": "Hala Stulecia - Sala Audytoryjna",
+      "osiedle": "Zacisze-Zalesie-Szczytniki"
+    },
+    "stulecia wroclaw": {
+      "district": "srodmiescie",
+      "name": "Hala Stulecia Wrocław",
+      "osiedle": "Zacisze-Zalesie-Szczytniki"
+    },
+    "surowiec wroclaw": {
+      "address": "ul. Ruska 46A, 50-079, Wrocław",
+      "district": "stare-miasto",
+      "name": "Surowiec Wrocław",
+      "osiedle": "Stare Miasto"
+    },
+    "synagoga pod bialym bocianem": {
+      "address": "Pawła Włodkowica 7, 50-072, Wrocław",
+      "district": "stare-miasto",
+      "name": "Synagoga Pod Białym Bocianem",
+      "osiedle": "Stare Miasto"
+    },
+    "tarczynski arena": {
+      "address": "Aleja Śląska 1, 54-118, Wrocław",
+      "district": "fabryczna",
+      "name": "Tarczyński Arena"
+    },
+    "teatr muzyczny capitol": {
+      "address": "Teatr Muzyczny Capitol ul. Piłsudskiego 67 50-020 Wrocław",
+      "district": "stare-miasto",
+      "name": "Teatr Muzyczny Capitol",
+      "osiedle": "Stare Miasto"
+    },
+    "teatr polski": {
+      "address": "Teatr Polski Gabrieli Zapolskiej 3 50-032 Wrocław",
+      "district": "stare-miasto",
+      "name": "Teatr Polski",
+      "osiedle": "Stare Miasto"
+    },
+    "teatr polski w podziemiu": {
+      "address": "Teatr Polski w Podziemiu Piekarnia ul. Księcia Witolda 62-67, 50-202 Wrocław",
+      "district": "stare-miasto",
+      "name": "Teatr Polski w Podziemiu",
+      "osiedle": "Stare Miasto"
+    },
+    "terminal event center": {
+      "address": "ul. Rakietowa 33, 54-615, Wrocław",
+      "district": "fabryczna",
+      "name": "Terminal Event  Center"
+    },
+    "vertigo jazz club restaurant": {
+      "address": "ul. Oławska 13, 50-123, Wrocław",
+      "district": "stare-miasto",
+      "name": "Vertigo Jazz Club & Restaurant",
+      "osiedle": "Stare Miasto"
+    },
+    "wedrowki": {
+      "district": "stare-miasto",
+      "name": "Klub Wędrówki",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "wroclawska": {
+      "district": "stare-miasto",
+      "name": "Opera Wrocławska",
+      "osiedle": "Przedmieście Świdnickie"
+    },
+    "wroclawski bazar smakoszy": {
+      "address": "ul. Paczkowska 26, 50-502, Wrocław",
+      "district": "srodmiescie",
+      "name": "Wrocławski Bazar Smakoszy"
+    },
+    "wroclawski teatr komedia": {
+      "address": "pl. Teatralny 4, 50-051, Wrocław",
+      "district": "stare-miasto",
+      "name": "Wrocławski Teatr Komedia",
+      "osiedle": "Stare Miasto"
+    },
+    "wroclawski teatr lalek": {
+      "address": "Wrocławski Teatr Lalek pl. Teatralny 4 50-051 Wrocław",
+      "district": "stare-miasto",
+      "name": "Wrocławski Teatr Lalek",
+      "osiedle": "Stare Miasto"
+    },
+    "wroclawski teatr pantomimy im henryka tomaszewskiego": {
+      "address": "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego ul. Dębowa 16 53-121 Wrocław",
+      "district": "srodmiescie",
+      "name": "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego"
+    },
+    "wroclawski teatr wspolczesny im marii i edmunda wiercinskich": {
+      "address": "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich ul. Rzeźnicza 12 50-132 Wrocław",
+      "district": "stare-miasto",
+      "name": "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich",
+      "osiedle": "Stare Miasto"
+    },
+    "wroclawski tor wyscigow konnych partynice": {
+      "address": "ul. Zwycięska 2, 53-033, Wrocław",
+      "district": "krzyki",
+      "name": "Wrocławski Tor Wyścigów Konnych – Partynice",
+      "osiedle": "Krzyki-Partynice"
+    },
+    "wroclawskie centrum kongresowe sala audytoryjna sala wielofunkcyjna re bistro": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Wrocławskie Centrum Kongresowe – Sala audytoryjna / Sala wielofunkcyjna / Re:bistro"
+    },
+    "wroclawskie zoo afrykarium": {
+      "address": "ul. Wróblewskiego 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Wrocławskie ZOO | Afrykarium"
+    },
+    "zaklete rewiry": {
+      "address": "Krakowska 100, 50-427, Wrocław",
+      "district": "krzyki",
+      "name": "Zaklęte Rewiry",
+      "osiedle": "Przedmieście Oławskie"
+    },
+    "zaklete rewiry klub pralnia": {
+      "address": "ul. Krakowska 100, 50-427, Wrocław",
+      "district": "krzyki",
+      "name": "Zaklęte Rewiry / Klub Pralnia",
+      "osiedle": "Krzyki-Partynice"
+    }
+  }
+}

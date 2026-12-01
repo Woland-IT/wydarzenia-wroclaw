@@ -1,0 +1,289 @@
+{
+  "50 069 wroclaw": {
+    "display": "50-069, Stare Miasto, Wrocław, województwo dolnośląskie, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "50-069, Wrocław"
+  },
+  "53 607 wroclaw": {
+    "display": "53-607, Szczepin, Wrocław, województwo dolnośląskie, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Szczepin",
+    "query": "53-607, Wrocław"
+  },
+  "akademia sztuk teatralnych im stanislawa wyspianskiego w krakowie filia we wroclawiu braniborska 59 53 680 wroclaw": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "osiedle": "",
+    "query": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu Braniborska 59 53-680 Wrocław"
+  },
+  "chociebuska 4 6 54 433 wroclaw": {
+    "display": "4-6, Chociebuska, Nowy Dwór, Wrocław, województwo dolnośląskie, 54-433, Polska",
+    "district": "fabryczna",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Nowy Dwór",
+    "query": "Chociebuska 4-6, 54-433, Wrocław"
+  },
+  "dwa swiaty 1 55 040 wroclaw": {
+    "display": "1, Dwa Światy, Bielany Wrocławskie, gmina Kobierzyce, powiat wrocławski, województwo dolnośląskie, 55-040, Polska",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "osiedle": "",
+    "query": "Dwa Światy 1, 55-040, Wrocław"
+  },
+  "generala wladyslawa sikorskiego 52 63 500 wroclaw": {
+    "display": "Generała Władysława Sikorskiego, Szczepin, Wrocław, województwo dolnośląskie, 53-659, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Szczepin",
+    "query": "Generała Władysława Sikorskiego 52, 63-500, Wrocław"
+  },
+  "goralska 5 53 610 wroclaw": {
+    "display": "5, Góralska, Szczepin, Wrocław, województwo dolnośląskie, 53-610, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Szczepin",
+    "query": "Góralska 5, 53-610, Wrocław"
+  },
+  "grabiszynska 241 53 234 wroclaw": {
+    "display": "MBO Solder Polska, 241, Grabiszyńska, Grabiszyn, Grabiszyn-Grabiszynek, Wrocław, województwo dolnośląskie, 53-234, Polska",
+    "district": "fabryczna",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Grabiszyn-Grabiszynek",
+    "query": "Grabiszyńska 241, 53-234, Wrocław"
+  },
+  "joannitow 13 50 086 wroclaw": {
+    "display": "13, Joannitów, Glinianki, Huby, Wrocław, województwo dolnośląskie, 50-525, Polska",
+    "district": "krzyki",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Huby",
+    "query": "Joannitów 13, 50-086, Wrocław"
+  },
+  "kazimierza wielkiego 50 50 078 wroclaw wroclaw": {
+    "display": "Nietota, 50, Kazimierza Wielkiego, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-078, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Kazimierza Wielkiego 50, 50-078 Wroclaw, Wrocław"
+  },
+  "kazimierza wielkiego 50 52 231 wroclaw": {
+    "display": "Nietota, 50, Kazimierza Wielkiego, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-078, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Kazimierza Wielkiego 50, 52-231, Wrocław"
+  },
+  "kolejowa 12 53 508 wroclaw": {
+    "display": "12, Kolejowa, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 53-508, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Przedmieście Świdnickie",
+    "query": "Kolejowa 12, 53-508, Wrocław"
+  },
+  "krakowska 100 50 427 wroclaw": {
+    "display": "100, Krakowska, Przedmieście Oławskie, Wrocław, województwo dolnośląskie, 50-427, Polska",
+    "district": "krzyki",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Przedmieście Oławskie",
+    "query": "Krakowska 100, 50-427, Wrocław"
+  },
+  "ksiecia witolda 60 3 50 203 wroclaw": {
+    "display": "Coffee Planet, 60/3, Księcia Witolda, Nadodrze, Wrocław, województwo dolnośląskie, 50-203, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Nadodrze",
+    "query": "Księcia Witolda 60/3, 50-203, Wrocław"
+  },
+  "kuznicza 29a wroclaw": {
+    "display": "29a, Kuźnicza, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-138, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Kuźnicza 29a, Wrocław"
+  },
+  "laciarska 4 50 104 wroclaw": {
+    "display": "4, Łaciarska, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-104, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Łaciarska 4, 50-104, Wrocław"
+  },
+  "mianowskiego 2b 51 605 wroclaw": {
+    "display": "Kompleks hotelowo-rekreacyjny \"Gem\", 2b, Józefa Mianowskiego, Zacisze, Zacisze-Zalesie-Szczytniki, Wrocław, województwo dolnośląskie, 51-605, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Zacisze-Zalesie-Szczytniki",
+    "query": "Mianowskiego 2b, 51-605, Wrocław"
+  },
+  "nowowiejska 38 50 315 wroclaw": {
+    "display": "Dom Edyty Stein, 38, Nowowiejska, Ołbin, Wrocław, województwo dolnośląskie, 50-315, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Ołbin",
+    "query": "Nowowiejska 38, 50-315, Wrocław"
+  },
+  "ofiar oswiecimskich 36 50 069 wroclaw": {
+    "display": "36, Ofiar Oświęcimskich, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-059, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Ofiar Oświęcimskich 36, 50-069, Wrocław"
+  },
+  "olawska 13 50 123 wroclaw": {
+    "display": "13, Oławska, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-123, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Oławska 13, 50-123, Wrocław"
+  },
+  "piekarnia centrum sztuk performatywnych instytutu grotowskiego wroclaw polska": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "osiedle": "",
+    "query": "Piekarnia – Centrum Sztuk Performatywnych Instytutu Grotowskiego, Wrocław, Polska"
+  },
+  "pilsudskiego 105 50 085 wroclaw": {
+    "display": "Dworzec Wrocław Główny, 105, Marszałka Józefa Piłsudskiego, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 50-085, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Przedmieście Świdnickie",
+    "query": "Piłsudskiego 105, 50-085, Wrocław"
+  },
+  "pl teatralny 4 50 051 wroclaw": {
+    "display": "Wrocławski Teatr Lalek, 4, plac Teatralny, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-051, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "pl. Teatralny 4, 50-051, Wrocław"
+  },
+  "pl wolnosci 7a 50 071 wroclaw": {
+    "display": "7a, Plac Wolności, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-071, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "pl. Wolności 7a, 50-071, Wrocław"
+  },
+  "plac dominikanski 2 50 159 wroclaw": {
+    "display": "Refektarz, 2-4, plac Dominikański, Ostrów Tumski, Stare Miasto, Wrocław, województwo dolnośląskie, 50-159, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Plac Dominikański 2 , 50-159, Wrocław"
+  },
+  "plac orlat lwowskich 20a 53 605 wroclaw": {
+    "display": "Gry i Komputery Minionej Ery, 20a, Plac Orląt Lwowskich, Szczepin, Wrocław, województwo dolnośląskie, 53-605, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Szczepin",
+    "query": "plac Orląt Lwowskich 20A, 53-605, Wrocław"
+  },
+  "plac swietego krzysztofa 1 50 056 wroclaw wroclaw": {
+    "display": "Kościół Świętego Krzysztofa, 1, plac Świętego Krzysztofa, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-056, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "plac Świętego Krzysztofa 1, 50-056 Wrocław, Wrocław"
+  },
+  "plac uniwersytecki 1 50 137 wroclaw": {
+    "display": "Muzeum Uniwersytetu Wrocławskiego, 1, Plac Uniwersytecki, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-137, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Plac Uniwersytecki 1, 50-137, Wrocław"
+  },
+  "podwale 37 38 50 040 wroclaw": {
+    "display": "Wędrówki, 37-38, Podwale, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 50-040, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Przedmieście Świdnickie",
+    "query": "Podwale 37/38, 50-040, Wrocław"
+  },
+  "rakietowa 33 54 615 wroclaw": {
+    "display": "Wojewódzkie Zrzeszenie Sportowe Niepełnosprawnych START, 33, Rakietowa, Muchobór Wielki, Wrocław, województwo dolnośląskie, 54-615, Polska",
+    "district": "fabryczna",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Muchobór Wielki",
+    "query": "Rakietowa 33, 54-615, Wrocław"
+  },
+  "ruska 46a 50 079 wroclaw": {
+    "display": "Surowiec, 46a, Ruska, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-079, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Ruska 46A, 50-079, Wrocław"
+  },
+  "rzeznicza 32 50 130 wroclaw": {
+    "display": "Sisi The Cork, 32-33, Rzeźnicza, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-130, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Rzeźnicza 32, 50-130, Wrocław"
+  },
+  "spiska 1 50 562 wroclaw": {
+    "display": "Wrocławskie Centrum Treningowe Spartan, 1, Spiska, Glinianki, Huby, Wrocław, województwo dolnośląskie, 50-562, Polska",
+    "district": "krzyki",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Huby",
+    "query": "Spiska 1, 50-562, Wrocław"
+  },
+  "spizowa 16 53 442 wroclaw": {
+    "display": "16, Spiżowa, Gajowice, Wrocław, województwo dolnośląskie, 53-442, Polska",
+    "district": "fabryczna",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Gajowice",
+    "query": "Spiżowa 16, 53-442, Wrocław"
+  },
+  "stefanii sempolowskiej 54a 50 001 wroclaw": {
+    "display": "54a, Stefanii Sempołowskiej, Bartoszowice, Biskupin-Sępolno-Dąbie-Bartoszowice, Wrocław, województwo dolnośląskie, 51-661, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Biskupin-Sępolno-Dąbie-Bartoszowice",
+    "query": "Stefanii Sempołowskiej 54a, 50-001, Wrocław"
+  },
+  "sw marcina 12 50 327 wroclaw": {
+    "display": "Kawiarenka św. Jadwigi, 12, Świętego Marcina, Ostrów Tumski, Stare Miasto, Wrocław, województwo dolnośląskie, 50-327, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "św. Marcina 12, 50-327, Wrocław"
+  },
+  "sw mikolaja 8 11 50 125 wroclaw": {
+    "display": "Nagi Kamerdyner, 8-11, Świętego Mikołaja, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-125, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Św. Mikołaja 8-11, 50-125, Wrocław"
+  },
+  "ul krakowska 180 52 015 wroclaw": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "osiedle": "",
+    "query": "ul.Krakowska 180, 52-015, Wrocław"
+  },
+  "wielkopolska 72 54 027 wroclaw": {
+    "display": "72, Wielkopolska, Złotniki, Leśnica, Wrocław, województwo dolnośląskie, 54-027, Polska",
+    "district": "fabryczna",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Leśnica",
+    "query": "Wielkopolska 72, 54-027, Wrocław"
+  },
+  "wita stwosza 12 2a 50 148 wroclaw": {
+    "display": "Niewidzialny Dom, 12/2a, Wita Stwosza, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-148, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Stare Miasto",
+    "query": "Wita Stwosza 12/2a, 50-148, Wrocław"
+  },
+  "wittiga 10 51 628 wroclaw": {
+    "display": "Duszpasterstwo Akademickie Redemptor, 10, Edwarda Wittiga, Wittigowo, Dąbie, Biskupin-Sępolno-Dąbie-Bartoszowice, Wrocław, województwo dolnośląskie, 51-628, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-01",
+    "osiedle": "Biskupin-Sępolno-Dąbie-Bartoszowice",
+    "query": "Wittiga 10, 51-628, Wrocław"
+  }
+}
