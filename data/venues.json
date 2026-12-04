@@ -569,6 +569,12 @@
       "district": "stare-miasto",
       "osiedle": "Stare Miasto",
       "postcode": "50-132"
+    },
+    "wyspa slodowa 7": {
+      "address": "Wyspa Słodowa 7, 50-266, Wrocław",
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto",
+      "postcode": "50-266"
     }
   },
   "eteatr": {
@@ -798,6 +804,10 @@
     "50-203": {
       "district": "srodmiescie"
     },
+    "50-266": {
+      "district": "stare-miasto",
+      "osiedle": "Stare Miasto"
+    },
     "50-304": {
       "district": "psie-pole",
       "osiedle": "Psie Pole-Zawidawie"
@@ -1018,6 +1028,12 @@
       "address": "ul. Księcia Witolda 60/3, 50-203, Wrocław",
       "district": "srodmiescie",
       "name": "Coffee Planet Wrocław"
+    },
+    "concordia design concordia taste wdech wydech": {
+      "address": "Wyspa Słodowa 7, 50-266, Wrocław",
+      "district": "stare-miasto",
+      "name": "Concordia Design / Concordia Taste / Wdech/Wydech",
+      "osiedle": "Stare Miasto"
     },
     "czasoprzestrzen zajezdnia dabie klub lacznik": {
       "address": "ul. Tramwajowa 1-3, 51-621, Wrocław",
@@ -1325,6 +1341,12 @@
       "name": "Narodowe Forum Muzyki",
       "osiedle": "Stare Miasto"
     },
+    "nfm foyer 1 czerwone kanapy": {
+      "address": "pl. Wolności 1, 50-071 Wrocław",
+      "district": "stare-miasto",
+      "name": "NFM, foyer -1, czerwone kanapy",
+      "osiedle": "Stare Miasto"
+    },
     "nfm foyer 3": {
       "address": "pl. Wolności 1, 50-071 Wrocław",
       "district": "stare-miasto",
@@ -1567,7 +1589,7 @@
       "osiedle": "Stare Miasto"
     },
     "stary klasztor piwnica": {
-      "address": "ul. Purkyniego 1, 50-155, Wrocław",
+      "address": "50-155, Wrocław",
       "district": "stare-miasto",
       "name": "Stary Klasztor - Piwnica",
       "osiedle": "Stare Miasto"
