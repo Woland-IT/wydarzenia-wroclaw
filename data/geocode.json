@@ -153,6 +153,13 @@
     "osiedle": "Przedmieście Świdnickie",
     "query": "Piłsudskiego 105, 50-085, Wrocław"
   },
+  "pl jana pawla ii nr 2 50 043 wroclaw": {
+    "display": "Plac Jana Pawła II, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-043, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-07",
+    "osiedle": "Stare Miasto",
+    "query": "pl. Jana Pawła II nr 2, 50-043 Wrocław"
+  },
   "pl teatralny 4 50 051 wroclaw": {
     "display": "Wrocławski Teatr Lalek, 4, plac Teatralny, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-051, Polska",
     "district": "stare-miasto",
@@ -202,12 +209,26 @@
     "osiedle": "Przedmieście Świdnickie",
     "query": "Podwale 37/38, 50-040, Wrocław"
   },
+  "pradzynskiego 39a 50 433 wroclaw": {
+    "display": "39a, Generała Ignacego Prądzyńskiego, Trójkąt, Przedmieście Oławskie, Wrocław, województwo dolnośląskie, 50-433, Polska",
+    "district": "krzyki",
+    "fetched_at": "2026-12-07",
+    "osiedle": "Przedmieście Oławskie",
+    "query": "Prądzyńskiego 39a, 50-433 Wrocław"
+  },
   "rakietowa 33 54 615 wroclaw": {
     "display": "Wojewódzkie Zrzeszenie Sportowe Niepełnosprawnych START, 33, Rakietowa, Muchobór Wielki, Wrocław, województwo dolnośląskie, 54-615, Polska",
     "district": "fabryczna",
     "fetched_at": "2026-12-01",
     "osiedle": "Muchobór Wielki",
     "query": "Rakietowa 33, 54-615, Wrocław"
+  },
+  "renoma pedet wroclaw polska": {
+    "display": "Renoma, Plac Tadeusza Kościuszki, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 50-024, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-07",
+    "osiedle": "Przedmieście Świdnickie",
+    "query": "Renoma / Pedet, Wrocław, Polska"
   },
   "ruska 46a 50 079 wroclaw": {
     "display": "Surowiec, 46a, Ruska, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-079, Polska",
@@ -257,6 +278,13 @@
     "fetched_at": "2026-12-01",
     "osiedle": "Stare Miasto",
     "query": "Św. Mikołaja 8-11, 50-125, Wrocław"
+  },
+  "teczowa 57 53 601 wroclaw": {
+    "display": "Drzewo Życia Studio Jogi, 57, Tęczowa, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 53-601, Polska",
+    "district": "stare-miasto",
+    "fetched_at": "2026-12-07",
+    "osiedle": "Przedmieście Świdnickie",
+    "query": "Tęczowa 57, 53-601 Wrocław"
   },
   "ul krakowska 180 52 015 wroclaw": {
     "display": "",
