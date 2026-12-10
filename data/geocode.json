@@ -160,6 +160,13 @@
     "osiedle": "Stare Miasto",
     "query": "pl. Jana Pawła II nr 2, 50-043 Wrocław"
   },
+  "pl swietojanski 1 54 076 wroclaw": {
+    "display": "Zamek w Leśnicy, 1, Plac Świętojański, Leśnica, Wrocław, województwo dolnośląskie, 54-076, Polska",
+    "district": "fabryczna",
+    "fetched_at": "2026-12-10",
+    "osiedle": "Leśnica",
+    "query": "pl. Świętojański 1, 54-076 Wrocław"
+  },
   "pl teatralny 4 50 051 wroclaw": {
     "display": "Wrocławski Teatr Lalek, 4, plac Teatralny, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-051, Polska",
     "district": "stare-miasto",

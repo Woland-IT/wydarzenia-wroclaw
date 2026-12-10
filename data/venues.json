@@ -94,6 +94,11 @@
       "osiedle": "Stare Miasto",
       "postcode": "53-681"
     },
+    "pl swietojanski 1": {
+      "address": "pl. Świętojański 1, 54-076, Wrocław",
+      "district": "fabryczna",
+      "postcode": "54-076"
+    },
     "pl teatralny 4": {
       "address": "pl. Teatralny 4, 50-051, Wrocław",
       "district": "stare-miasto",
@@ -957,6 +962,9 @@
     "54-027": {
       "district": "fabryczna"
     },
+    "54-076": {
+      "district": "fabryczna"
+    },
     "54-118": {
       "district": "fabryczna"
     },
@@ -1167,6 +1175,12 @@
       "address": "ul. Wystawowa 1, 51-618, Wrocław",
       "district": "srodmiescie",
       "name": "Hala Stulecia - Sala Audytoryjna"
+    },
+    "hala stulecia sala audytoryjna wck": {
+      "address": "ul. Wystawowa 1, 51-618, Wrocław",
+      "district": "srodmiescie",
+      "name": "Hala Stulecia - Sala Audytoryjna (WCK)",
+      "osiedle": "Zacisze-Zalesie-Szczytniki"
     },
     "hala stulecia wroclaw": {
       "address": "ul. Wystawowa 1, 51-618, Wrocław",
@@ -1466,6 +1480,11 @@
       "name": "Opera Wrocławska",
       "osiedle": "Stare Miasto"
     },
+    "opt zamek dawniej centrum kultury zamek": {
+      "address": "pl. Świętojański 1, 54-076, Wrocław",
+      "district": "fabryczna",
+      "name": "OPT Zamek (dawniej Centrum Kultury „ZAMEK”)"
+    },
     "oratorium marianum": {
       "address": "pl. Uniwersytecki 1, 50-137, Wrocław",
       "district": "stare-miasto",
@@ -1683,6 +1702,11 @@
     "stulecia sala audytoryjna": {
       "district": "srodmiescie",
       "name": "Hala Stulecia - Sala Audytoryjna",
+      "osiedle": "Zacisze-Zalesie-Szczytniki"
+    },
+    "stulecia sala audytoryjna wck": {
+      "district": "srodmiescie",
+      "name": "Hala Stulecia - Sala Audytoryjna (WCK)",
       "osiedle": "Zacisze-Zalesie-Szczytniki"
     },
     "stulecia wroclaw": {
